@@ -214,4 +214,10 @@ The ML pipeline improves for free. Funding covers hosting at scale, the satellit
 
 ## Hackathon
 
-Built at [hackathon name], **2nd place**. VCs offered a 2-week sprint to demonstrate resourcefulness before funding.
+Built at **CheeseHacks** (Google Developer Student Club, UW-Madison), **2nd place**. VCs offered a 2-week sprint to demonstrate resourcefulness before funding.
+
+## Team
+
+- **Devan Kittelson** 
+- **Aaron Dong**
+- **Ayan Shah** 
